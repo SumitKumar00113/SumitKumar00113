@@ -73,5 +73,6 @@ I'm Sumit Kumar, a 3rd-year B.Tech Computer Science Engineering student passiona
 ---
 
 [![](https://visitcount.itsvg.in/api?id=SumitKumar00113&icon=0&color=0)](https://visitcount.itsvg.in)
+![Snake animation](https://raw.githubusercontent.com/SumitKumar00113/SumitKumar00113/output/github-contribution-grid-snake-dark.svg)
 
 <!-- Proudly created and customized for Sumit Kumar --> 
