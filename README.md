@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./banner.svg" width="100%" alt="Sumit Kumar, React developer. Seasonal weather banner."/>
@@ -16,6 +17,7 @@
 | 🌈 On the horizon | Web3, Blockchain, Open Source, Python and ML |
 
 I'm a third-year B.Tech CSE student who learns by building.
+
 **Build → Break → Debug → Learn → Repeat.**
 
 ## 🗺️ Things I've built
@@ -49,9 +51,17 @@ Also: RabbitMQ, Mongoose, Socket.IO
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=SumitKumar00113&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SumitKumar00113&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
-<img width="100%" src="https://raw.githubusercontent.com/SumitKumar00113/SumitKumar00113/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
+### 🔥 GitHub Streak
+
+<img width="70%" src="https://streak-stats.demolab.com?user=SumitKumar00113&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+### 📊 Contribution Activity
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SumitKumar00113&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph"/>
+
+### 🐍 Contribution Snake
+
+<img width="100%" src="https://raw.githubusercontent.com/SumitKumar00113/SumitKumar00113/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
 
 **Thanks for stopping by. A little progress every day adds up.**
 
